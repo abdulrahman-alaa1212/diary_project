@@ -1,0 +1,783 @@
+{
+  "institutions": [
+    {
+      "name": "مصنع اللؤلؤة للجبن",
+      "type": "factory",
+      "metadata": {
+        "capacity": "30 صفيحة جبن يومياً",
+        "location": "القاهرة"
+      },
+      "id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "created_at": "2025-09-19T11:26:41.457Z"
+    },
+    {
+      "name": "معمل الفرز الذهبي",
+      "type": "lab",
+      "metadata": {
+        "products": [
+          "لبن فرز",
+          "قشطة",
+          "زبدة",
+          "جبنة قريش"
+        ],
+        "location": "الجيزة"
+      },
+      "id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "created_at": "2025-09-19T11:26:41.458Z"
+    }
+  ],
+  "products": [
+    {
+      "name": "لبن خام جاموسي",
+      "category": "raw_milk",
+      "unit": "لتر",
+      "price_per_unit": 12,
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "id": "d369257c-c5a8-4be1-a3d7-081f7ede13f5",
+      "created_at": "2025-09-19T11:26:41.459Z"
+    },
+    {
+      "name": "جبنة بيضاء صفايح",
+      "category": "cheese",
+      "unit": "صفيحة",
+      "price_per_unit": 150,
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "id": "cbaf50b2-3da1-4358-a628-2356ff213e3e",
+      "created_at": "2025-09-19T11:26:41.460Z"
+    },
+    {
+      "name": "لبن خام",
+      "category": "raw_milk",
+      "unit": "لتر",
+      "price_per_unit": 11,
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "id": "a942af80-f8e8-474e-a41a-330bdb5eeda5",
+      "created_at": "2025-09-19T11:26:41.461Z"
+    },
+    {
+      "name": "لبن فرز",
+      "category": "sorted",
+      "unit": "لتر",
+      "price_per_unit": 8,
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "id": "77add87d-6440-4090-98d4-f4def3814216",
+      "created_at": "2025-09-19T11:26:41.462Z"
+    },
+    {
+      "name": "قشطة صفايح",
+      "category": "cream",
+      "unit": "صفيحة",
+      "price_per_unit": 80,
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "id": "7d8a0d4a-c2d8-4a7d-83c2-26fab774e48a",
+      "created_at": "2025-09-19T11:26:41.463Z"
+    }
+  ],
+  "suppliers": [
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "name": "مزرعة أبو أحمد",
+      "contact": {
+        "phone": "01012345678",
+        "address": "قرية الخصوص، القليوبية"
+      },
+      "credit_limit": 50000,
+      "balance": 15000,
+      "id": "559b7e17-2333-411d-9008-9040e879d442",
+      "created_at": "2025-09-19T11:26:41.464Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "name": "مزرعة النيل",
+      "contact": {
+        "phone": "01155667788",
+        "address": "قرية البراجيل، الجيزة"
+      },
+      "credit_limit": 40000,
+      "balance": 8500,
+      "id": "2f1fdc49-608d-484a-9396-dc87d1af6525",
+      "created_at": "2025-09-19T11:26:41.465Z"
+    },
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "name": "مزرعة الفلاح",
+      "contact": {
+        "phone": "01098765432",
+        "address": "قرية شبرا البلد، الغربية"
+      },
+      "credit_limit": 30000,
+      "balance": 5200,
+      "id": "9514056a-1519-4c04-8b4f-4ae4d382a628",
+      "created_at": "2025-09-19T11:26:41.466Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "name": "مزرعة الخير",
+      "contact": {
+        "phone": "01122334455",
+        "address": "قرية البراجيل، الجيزة"
+      },
+      "credit_limit": 25000,
+      "balance": 3800,
+      "id": "ff643992-9a9e-4e8e-ab16-d62ca2274021",
+      "created_at": "2025-09-19T11:26:41.466Z"
+    }
+  ],
+  "employees": [],
+  "purchases": [
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "supplier_id": "559b7e17-2333-411d-9008-9040e879d442",
+      "date": "2025-09-19",
+      "total": 1449.01,
+      "paid": 1014.31,
+      "status": "received",
+      "id": "8fa24184-798e-43a3-b523-3fb27c1f6ea7",
+      "created_at": "2025-09-19T11:26:41.500Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "supplier_id": "2f1fdc49-608d-484a-9396-dc87d1af6525",
+      "date": "2025-09-19",
+      "total": 1183.21,
+      "paid": 709.93,
+      "status": "received",
+      "id": "4c4e7752-a555-4847-8129-1bf6d21a4535",
+      "created_at": "2025-09-19T11:26:41.502Z"
+    },
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "supplier_id": "559b7e17-2333-411d-9008-9040e879d442",
+      "date": "2025-09-18",
+      "total": 1531.34,
+      "paid": 1071.94,
+      "status": "received",
+      "id": "2b8b1845-c7db-4066-a130-a203c3687903",
+      "created_at": "2025-09-19T11:26:41.503Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "supplier_id": "2f1fdc49-608d-484a-9396-dc87d1af6525",
+      "date": "2025-09-18",
+      "total": 1151.96,
+      "paid": 691.18,
+      "status": "received",
+      "id": "c7f0821c-4f93-43f4-af93-27c7e1132432",
+      "created_at": "2025-09-19T11:26:41.508Z"
+    },
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "supplier_id": "559b7e17-2333-411d-9008-9040e879d442",
+      "date": "2025-09-17",
+      "total": 1921.79,
+      "paid": 1345.25,
+      "status": "received",
+      "id": "7c87ee96-caa8-4189-969a-e4737c58a6f5",
+      "created_at": "2025-09-19T11:26:41.509Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "supplier_id": "2f1fdc49-608d-484a-9396-dc87d1af6525",
+      "date": "2025-09-17",
+      "total": 1612.13,
+      "paid": 967.28,
+      "status": "received",
+      "id": "6cad5ea3-0903-4546-b1f5-58ef74f626f4",
+      "created_at": "2025-09-19T11:26:41.512Z"
+    },
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "supplier_id": "559b7e17-2333-411d-9008-9040e879d442",
+      "date": "2025-09-16",
+      "total": 2556.06,
+      "paid": 1789.24,
+      "status": "pending",
+      "id": "9ebcd4fe-60b0-4112-bcdc-54180c601c5f",
+      "created_at": "2025-09-19T11:26:41.517Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "supplier_id": "2f1fdc49-608d-484a-9396-dc87d1af6525",
+      "date": "2025-09-16",
+      "total": 1621.37,
+      "paid": 972.82,
+      "status": "received",
+      "id": "5d509070-542a-4433-9315-2b4a18bd94af",
+      "created_at": "2025-09-19T11:26:41.520Z"
+    },
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "supplier_id": "559b7e17-2333-411d-9008-9040e879d442",
+      "date": "2025-09-15",
+      "total": 2470.89,
+      "paid": 1729.62,
+      "status": "pending",
+      "id": "444fa4b3-66d7-4c1c-9e1f-a5fcc96dcb7f",
+      "created_at": "2025-09-19T11:26:41.523Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "supplier_id": "2f1fdc49-608d-484a-9396-dc87d1af6525",
+      "date": "2025-09-15",
+      "total": 960.97,
+      "paid": 576.58,
+      "status": "received",
+      "id": "5af7bf83-855f-40e3-a986-60afb3145bfd",
+      "created_at": "2025-09-19T11:26:41.526Z"
+    },
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "supplier_id": "559b7e17-2333-411d-9008-9040e879d442",
+      "date": "2025-09-14",
+      "total": 1890.22,
+      "paid": 1323.15,
+      "status": "pending",
+      "id": "054e782c-cd05-4ee4-95b9-6355ca322af8",
+      "created_at": "2025-09-19T11:26:41.531Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "supplier_id": "2f1fdc49-608d-484a-9396-dc87d1af6525",
+      "date": "2025-09-14",
+      "total": 1180.06,
+      "paid": 708.04,
+      "status": "pending",
+      "id": "08c1f756-a83a-4684-9daf-98fd77a21273",
+      "created_at": "2025-09-19T11:26:41.534Z"
+    },
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "supplier_id": "559b7e17-2333-411d-9008-9040e879d442",
+      "date": "2025-09-13",
+      "total": 1662.92,
+      "paid": 1164.04,
+      "status": "pending",
+      "id": "04bfd2b6-b19a-441b-837d-9335c60508eb",
+      "created_at": "2025-09-19T11:26:41.542Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "supplier_id": "2f1fdc49-608d-484a-9396-dc87d1af6525",
+      "date": "2025-09-13",
+      "total": 1826.99,
+      "paid": 1096.19,
+      "status": "pending",
+      "id": "e8ced04c-e9d9-4796-908f-0c2f7b078666",
+      "created_at": "2025-09-19T11:26:41.545Z"
+    },
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "supplier_id": "559b7e17-2333-411d-9008-9040e879d442",
+      "date": "2025-09-12",
+      "total": 2606.12,
+      "paid": 1824.29,
+      "status": "pending",
+      "id": "9f08de57-5253-4244-bbad-91ecb180e83e",
+      "created_at": "2025-09-19T11:26:41.551Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "supplier_id": "2f1fdc49-608d-484a-9396-dc87d1af6525",
+      "date": "2025-09-12",
+      "total": 1960.88,
+      "paid": 1176.53,
+      "status": "pending",
+      "id": "49d120d5-e571-49d7-afb4-ef0da85c57e3",
+      "created_at": "2025-09-19T11:26:41.556Z"
+    },
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "supplier_id": "559b7e17-2333-411d-9008-9040e879d442",
+      "date": "2025-09-11",
+      "total": 3114,
+      "paid": 2179.8,
+      "status": "pending",
+      "id": "c215cb09-e7c3-49b4-8871-990f5afb5803",
+      "created_at": "2025-09-19T11:26:41.570Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "supplier_id": "2f1fdc49-608d-484a-9396-dc87d1af6525",
+      "date": "2025-09-11",
+      "total": 1973.18,
+      "paid": 1183.91,
+      "status": "pending",
+      "id": "1d00125e-f065-4c33-9c41-142e9165ef43",
+      "created_at": "2025-09-19T11:26:41.580Z"
+    },
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "supplier_id": "559b7e17-2333-411d-9008-9040e879d442",
+      "date": "2025-09-10",
+      "total": 3097.94,
+      "paid": 2168.56,
+      "status": "pending",
+      "id": "777e05f0-3884-40dd-aac0-358c64abb3aa",
+      "created_at": "2025-09-19T11:26:41.583Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "supplier_id": "2f1fdc49-608d-484a-9396-dc87d1af6525",
+      "date": "2025-09-10",
+      "total": 1124.29,
+      "paid": 674.57,
+      "status": "pending",
+      "id": "4d17ba50-17bf-4614-b754-2738776b301c",
+      "created_at": "2025-09-19T11:26:41.585Z"
+    }
+  ],
+  "purchase_items": [
+    {
+      "purchase_id": "8fa24184-798e-43a3-b523-3fb27c1f6ea7",
+      "qty": 118,
+      "unit_price": 12.27977007056742,
+      "total_price": 1449.0128683269554,
+      "id": "2a5f2522-471f-4b5a-9885-7c423a74b198",
+      "created_at": "2025-09-19T11:26:41.500Z"
+    },
+    {
+      "purchase_id": "4c4e7752-a555-4847-8129-1bf6d21a4535",
+      "qty": 113,
+      "unit_price": 10.470899894354975,
+      "total_price": 1183.2116880621122,
+      "id": "500de850-6916-4375-b451-a62611aabc96",
+      "created_at": "2025-09-19T11:26:41.502Z"
+    },
+    {
+      "purchase_id": "2b8b1845-c7db-4066-a130-a203c3687903",
+      "qty": 124,
+      "unit_price": 12.349516770344753,
+      "total_price": 1531.3400795227494,
+      "id": "00babca8-dade-4fda-86d3-533d790c8699",
+      "created_at": "2025-09-19T11:26:41.504Z"
+    },
+    {
+      "purchase_id": "c7f0821c-4f93-43f4-af93-27c7e1132432",
+      "qty": 105,
+      "unit_price": 10.971042511125287,
+      "total_price": 1151.9594636681552,
+      "id": "67b1eee9-4fea-40b8-809c-f9b8353a6c63",
+      "created_at": "2025-09-19T11:26:41.508Z"
+    },
+    {
+      "purchase_id": "7c87ee96-caa8-4189-969a-e4737c58a6f5",
+      "qty": 174,
+      "unit_price": 11.044741900220169,
+      "total_price": 1921.7850906383094,
+      "id": "43dc8423-e5a2-475b-a013-19d174d54f40",
+      "created_at": "2025-09-19T11:26:41.510Z"
+    },
+    {
+      "purchase_id": "6cad5ea3-0903-4546-b1f5-58ef74f626f4",
+      "qty": 153,
+      "unit_price": 10.536799362387178,
+      "total_price": 1612.1303024452384,
+      "id": "f1f8a8ff-bf2f-4015-aa4f-27dcb2172883",
+      "created_at": "2025-09-19T11:26:41.514Z"
+    },
+    {
+      "purchase_id": "9ebcd4fe-60b0-4112-bcdc-54180c601c5f",
+      "qty": 199,
+      "unit_price": 12.844503555081735,
+      "total_price": 2556.0562074612653,
+      "id": "e8be1ad3-3a17-4cb2-ab80-a8d09eb4addc",
+      "created_at": "2025-09-19T11:26:41.518Z"
+    },
+    {
+      "purchase_id": "5d509070-542a-4433-9315-2b4a18bd94af",
+      "qty": 153,
+      "unit_price": 10.597177386115355,
+      "total_price": 1621.3681400756493,
+      "id": "25c0acc7-cd5f-4468-b7d5-9f5a2a065fda",
+      "created_at": "2025-09-19T11:26:41.521Z"
+    },
+    {
+      "purchase_id": "444fa4b3-66d7-4c1c-9e1f-a5fcc96dcb7f",
+      "qty": 202,
+      "unit_price": 12.232106720449094,
+      "total_price": 2470.885557530717,
+      "id": "63bd8a58-e50b-4d9f-9dfd-8dcfbf54fdc0",
+      "created_at": "2025-09-19T11:26:41.523Z"
+    },
+    {
+      "purchase_id": "5af7bf83-855f-40e3-a986-60afb3145bfd",
+      "qty": 90,
+      "unit_price": 10.67745787736397,
+      "total_price": 960.9712089627574,
+      "id": "ecabfaca-82d3-417d-be0b-7f7ed2eff059",
+      "created_at": "2025-09-19T11:26:41.529Z"
+    },
+    {
+      "purchase_id": "054e782c-cd05-4ee4-95b9-6355ca322af8",
+      "qty": 154,
+      "unit_price": 12.274145526977815,
+      "total_price": 1890.2184111545835,
+      "id": "490827fb-1229-4abb-beb1-5fc52c022a96",
+      "created_at": "2025-09-19T11:26:41.532Z"
+    },
+    {
+      "purchase_id": "08c1f756-a83a-4684-9daf-98fd77a21273",
+      "qty": 105,
+      "unit_price": 11.238693200130855,
+      "total_price": 1180.06278601374,
+      "id": "109d44e9-bcb0-484c-b4f1-409e1ed0709b",
+      "created_at": "2025-09-19T11:26:41.537Z"
+    },
+    {
+      "purchase_id": "04bfd2b6-b19a-441b-837d-9335c60508eb",
+      "qty": 137,
+      "unit_price": 12.138097307344577,
+      "total_price": 1662.919331106207,
+      "id": "00f9ed04-0fd9-408b-b767-cf0859428f9b",
+      "created_at": "2025-09-19T11:26:41.543Z"
+    },
+    {
+      "purchase_id": "e8ced04c-e9d9-4796-908f-0c2f7b078666",
+      "qty": 163,
+      "unit_price": 11.20852024595651,
+      "total_price": 1826.9888000909111,
+      "id": "cfc43576-2522-4525-b702-309b6c52fac9",
+      "created_at": "2025-09-19T11:26:41.546Z"
+    },
+    {
+      "purchase_id": "9f08de57-5253-4244-bbad-91ecb180e83e",
+      "qty": 226,
+      "unit_price": 11.531511133669934,
+      "total_price": 2606.121516209405,
+      "id": "9f7f064e-44e1-4790-899c-bde85833efca",
+      "created_at": "2025-09-19T11:26:41.553Z"
+    },
+    {
+      "purchase_id": "49d120d5-e571-49d7-afb4-ef0da85c57e3",
+      "qty": 183,
+      "unit_price": 10.715215157467673,
+      "total_price": 1960.8843738165842,
+      "id": "d4e6f0c4-2e38-44f3-9287-424083d702e1",
+      "created_at": "2025-09-19T11:26:41.560Z"
+    },
+    {
+      "purchase_id": "c215cb09-e7c3-49b4-8871-990f5afb5803",
+      "qty": 253,
+      "unit_price": 12.308301728921105,
+      "total_price": 3114.0003374170396,
+      "id": "71ffeb5e-a462-414a-bcdb-021c504a1e93",
+      "created_at": "2025-09-19T11:26:41.571Z"
+    },
+    {
+      "purchase_id": "1d00125e-f065-4c33-9c41-142e9165ef43",
+      "qty": 169,
+      "unit_price": 11.67563679256828,
+      "total_price": 1973.1826179440393,
+      "id": "81750fef-d3ce-4ddc-8105-c08fdc777dda",
+      "created_at": "2025-09-19T11:26:41.581Z"
+    },
+    {
+      "purchase_id": "777e05f0-3884-40dd-aac0-358c64abb3aa",
+      "qty": 241,
+      "unit_price": 12.854520480091034,
+      "total_price": 3097.939435701939,
+      "id": "ba63b4ce-6682-4717-ad92-ae123539e771",
+      "created_at": "2025-09-19T11:26:41.583Z"
+    },
+    {
+      "purchase_id": "4d17ba50-17bf-4614-b754-2738776b301c",
+      "qty": 101,
+      "unit_price": 11.131546861344146,
+      "total_price": 1124.2862329957588,
+      "id": "d771fef8-786e-40b3-a2cd-dde5636fbc78",
+      "created_at": "2025-09-19T11:26:41.585Z"
+    }
+  ],
+  "inventory_batches": [],
+  "inventory_movements": [],
+  "productions": [],
+  "sales": [],
+  "sale_items": [],
+  "expenses": [
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "date": "2025-09-19",
+      "category": "مياه",
+      "description": "مياه - مصنع اللؤلؤة للجبن",
+      "amount": 2079,
+      "paid": 1663,
+      "id": "f9c77647-e918-4e71-a120-41004b971cd5",
+      "created_at": "2025-09-19T11:26:41.467Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "date": "2025-09-19",
+      "category": "مياه",
+      "description": "مياه - معمل الفرز الذهبي",
+      "amount": 805,
+      "paid": 724,
+      "id": "c8f7a3b4-53d6-4066-b367-977435a788f6",
+      "created_at": "2025-09-19T11:26:41.468Z"
+    },
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "date": "2025-09-18",
+      "category": "مياه",
+      "description": "مياه - مصنع اللؤلؤة للجبن",
+      "amount": 2359,
+      "paid": 1887,
+      "id": "63d30a1b-2598-4b21-9408-eb3ba11e374c",
+      "created_at": "2025-09-19T11:26:41.469Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "date": "2025-09-18",
+      "category": "مياه",
+      "description": "مياه - معمل الفرز الذهبي",
+      "amount": 905,
+      "paid": 814,
+      "id": "71b75c6a-453d-4eb9-8751-14028d745b8e",
+      "created_at": "2025-09-19T11:26:41.470Z"
+    },
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "date": "2025-09-17",
+      "category": "رواتب",
+      "description": "رواتب - مصنع اللؤلؤة للجبن",
+      "amount": 2066,
+      "paid": 1652,
+      "id": "b7046938-8f6f-4fbb-94ee-4882bb678384",
+      "created_at": "2025-09-19T11:26:41.471Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "date": "2025-09-17",
+      "category": "كهرباء",
+      "description": "كهرباء - معمل الفرز الذهبي",
+      "amount": 648,
+      "paid": 583,
+      "id": "34f5941e-242e-4790-b124-6d5384abe92b",
+      "created_at": "2025-09-19T11:26:41.471Z"
+    },
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "date": "2025-09-16",
+      "category": "مواد تنظيف",
+      "description": "مواد تنظيف - مصنع اللؤلؤة للجبن",
+      "amount": 1842,
+      "paid": 1473,
+      "id": "90b5575d-db5c-4122-a537-5082f8916bf9",
+      "created_at": "2025-09-19T11:26:41.473Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "date": "2025-09-16",
+      "category": "صيانة",
+      "description": "صيانة - معمل الفرز الذهبي",
+      "amount": 574,
+      "paid": 516,
+      "id": "5c0ab0f7-5572-486b-bc21-cbca998d5054",
+      "created_at": "2025-09-19T11:26:41.475Z"
+    },
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "date": "2025-09-15",
+      "category": "وقود",
+      "description": "وقود - مصنع اللؤلؤة للجبن",
+      "amount": 2459,
+      "paid": 1967,
+      "id": "0ca2cc7e-bbf9-4661-9ea7-db135c15f35c",
+      "created_at": "2025-09-19T11:26:41.477Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "date": "2025-09-15",
+      "category": "صيانة",
+      "description": "صيانة - معمل الفرز الذهبي",
+      "amount": 378,
+      "paid": 340,
+      "id": "23e808cc-b3b9-4445-8b8f-66c21b5ee89d",
+      "created_at": "2025-09-19T11:26:41.478Z"
+    },
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "date": "2025-09-14",
+      "category": "وقود",
+      "description": "وقود - مصنع اللؤلؤة للجبن",
+      "amount": 1480,
+      "paid": 1184,
+      "id": "266226f4-bb0f-488c-b9a0-e1f930880c64",
+      "created_at": "2025-09-19T11:26:41.479Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "date": "2025-09-14",
+      "category": "وقود",
+      "description": "وقود - معمل الفرز الذهبي",
+      "amount": 1055,
+      "paid": 949,
+      "id": "d23f2330-ad0e-4deb-987d-6f4c87d89421",
+      "created_at": "2025-09-19T11:26:41.481Z"
+    },
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "date": "2025-09-13",
+      "category": "كهرباء",
+      "description": "كهرباء - مصنع اللؤلؤة للجبن",
+      "amount": 684,
+      "paid": 547,
+      "id": "0eaa879e-3084-422f-b2d1-0031bbeb236d",
+      "created_at": "2025-09-19T11:26:41.482Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "date": "2025-09-13",
+      "category": "وقود",
+      "description": "وقود - معمل الفرز الذهبي",
+      "amount": 1036,
+      "paid": 932,
+      "id": "dcfc736d-d541-47cf-b8d0-d5c17bc9fa1d",
+      "created_at": "2025-09-19T11:26:41.485Z"
+    },
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "date": "2025-09-12",
+      "category": "مواد تنظيف",
+      "description": "مواد تنظيف - مصنع اللؤلؤة للجبن",
+      "amount": 1926,
+      "paid": 1540,
+      "id": "66487f02-f475-4d5b-9cb3-3b3e6ca8bc23",
+      "created_at": "2025-09-19T11:26:41.486Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "date": "2025-09-12",
+      "category": "وقود",
+      "description": "وقود - معمل الفرز الذهبي",
+      "amount": 695,
+      "paid": 625,
+      "id": "16386cf6-c14b-4614-9d8f-645326898ab5",
+      "created_at": "2025-09-19T11:26:41.487Z"
+    },
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "date": "2025-09-11",
+      "category": "كهرباء",
+      "description": "كهرباء - مصنع اللؤلؤة للجبن",
+      "amount": 1275,
+      "paid": 1020,
+      "id": "f12d6f91-3561-4a84-83ae-43a1b1645551",
+      "created_at": "2025-09-19T11:26:41.488Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "date": "2025-09-11",
+      "category": "صيانة",
+      "description": "صيانة - معمل الفرز الذهبي",
+      "amount": 384,
+      "paid": 345,
+      "id": "aa72d483-4d5c-4a3d-b450-98030efe190b",
+      "created_at": "2025-09-19T11:26:41.489Z"
+    },
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "date": "2025-09-10",
+      "category": "مواد تنظيف",
+      "description": "مواد تنظيف - مصنع اللؤلؤة للجبن",
+      "amount": 1240,
+      "paid": 992,
+      "id": "3cd2d646-0d8f-4a6c-9c65-d4eda6a1fbc6",
+      "created_at": "2025-09-19T11:26:41.490Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "date": "2025-09-10",
+      "category": "صيانة",
+      "description": "صيانة - معمل الفرز الذهبي",
+      "amount": 650,
+      "paid": 585,
+      "id": "36ff7201-280b-4f1a-b9d3-f712dba8c1b5",
+      "created_at": "2025-09-19T11:26:41.491Z"
+    },
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "date": "2025-09-09",
+      "category": "مياه",
+      "description": "مياه - مصنع اللؤلؤة للجبن",
+      "amount": 515,
+      "paid": 412,
+      "id": "102e0f39-d6a9-4f94-aa63-8ba7e412ec4e",
+      "created_at": "2025-09-19T11:26:41.491Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "date": "2025-09-09",
+      "category": "مواد تنظيف",
+      "description": "مواد تنظيف - معمل الفرز الذهبي",
+      "amount": 650,
+      "paid": 585,
+      "id": "c2df5838-0f72-4612-b948-747507634872",
+      "created_at": "2025-09-19T11:26:41.492Z"
+    },
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "date": "2025-09-08",
+      "category": "رواتب",
+      "description": "رواتب - مصنع اللؤلؤة للجبن",
+      "amount": 1855,
+      "paid": 1484,
+      "id": "7800a192-11a6-4391-aad7-3feffa8d7e71",
+      "created_at": "2025-09-19T11:26:41.493Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "date": "2025-09-08",
+      "category": "مواد تنظيف",
+      "description": "مواد تنظيف - معمل الفرز الذهبي",
+      "amount": 695,
+      "paid": 625,
+      "id": "05d045f2-8d7a-46f4-b1a1-1c10c60e53ba",
+      "created_at": "2025-09-19T11:26:41.493Z"
+    },
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "date": "2025-09-07",
+      "category": "مياه",
+      "description": "مياه - مصنع اللؤلؤة للجبن",
+      "amount": 2226,
+      "paid": 1780,
+      "id": "ca4cef49-029c-481f-bf25-7bf18f953172",
+      "created_at": "2025-09-19T11:26:41.496Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "date": "2025-09-07",
+      "category": "مياه",
+      "description": "مياه - معمل الفرز الذهبي",
+      "amount": 854,
+      "paid": 768,
+      "id": "756e821a-1834-4365-9750-de5c416008fc",
+      "created_at": "2025-09-19T11:26:41.497Z"
+    },
+    {
+      "institution_id": "d15b8384-fafa-4f22-901f-0dc3c56e6f7f",
+      "date": "2025-09-06",
+      "category": "صيانة",
+      "description": "صيانة - مصنع اللؤلؤة للجبن",
+      "amount": 2402,
+      "paid": 1921,
+      "id": "f1ccbbc2-08c7-4963-9eaa-b849beca7b0d",
+      "created_at": "2025-09-19T11:26:41.498Z"
+    },
+    {
+      "institution_id": "5cdcdbed-cd8f-4df6-a011-502a8d81c264",
+      "date": "2025-09-06",
+      "category": "وقود",
+      "description": "وقود - معمل الفرز الذهبي",
+      "amount": 354,
+      "paid": 318,
+      "id": "b7f3fa3a-9421-419e-abf1-41ec0c293b7a",
+      "created_at": "2025-09-19T11:26:41.499Z"
+    }
+  ],
+  "accounts_receivable": [],
+  "accounts_payable": [],
+  "audit_logs": [],
+  "media": [],
+  "users": []
+}
